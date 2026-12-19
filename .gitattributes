@@ -1,0 +1,3 @@
+# Wszystkie pliki tekstowe w repozytorium z koñcami linii LF (Linux),
+# nawet jeœli s¹ edytowane w Visual Studio na Windowsie.
+* text=auto eol=lf

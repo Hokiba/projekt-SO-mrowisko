@@ -1,0 +1,19 @@
+# Pliki Visual Studio
+.vs/
+*.user
+*.suo
+out/
+CMakeSettings.json
+
+# Pliki poœrednie kompilacji
+*.o
+
+# Programy wynikowe (budowane przez make)
+mrowisko
+mrowka
+krolowa
+przyroda
+logger
+
+# Logi z przebiegu symulacji
+logs/
